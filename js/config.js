@@ -30,7 +30,7 @@ const CONFIG = {
     { icon: "github", label: "GitHub", url: "https://github.com/mahin00r" },
     { icon: "twitter", label: "X (Twitter)", url: "https://x.com/hi_mahinoor" },
     { icon: "huggingface", label: "Hugging Face", url: "https://huggingface.co/mahin00r" },
-    // { icon: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/in/YOUR_LINKEDIN/" },
+    { icon: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/in/mahinoorrahman/" },
     // { icon: "email", label: "Email", url: "mailto:YOUR_EMAIL@example.com" },
   ],
 
