@@ -8,7 +8,7 @@ A single static page: plain HTML and CSS, no JavaScript and no build step.
 
 - `index.html` holds all the content. Each section (About, Experience, Projects, Research, Education, Skills, Contact) starts with a comment such as `<!-- Projects -->`.
 - `css/style.css` holds the design. Colors and sizes are variables at the top; change `--accent` to re-theme the site.
-- The photo is your GitHub avatar, so changing your GitHub profile picture updates the site too. To use a different photo, add the image to the repo and point the `avatar` image's `src` at it.
+- The photo is `images/mahinoor-rahman.jpg`, a 480×480 square crop shown in a circle. Replace that file with another square photo to change it; it is also used as the browser-tab icon and the link-preview image.
 
 ## Local preview
 
