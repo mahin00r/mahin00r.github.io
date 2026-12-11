@@ -162,7 +162,7 @@ h2 { margin-bottom: 24px; font-size: 1.5rem; font-weight: 700; letter-spacing: -
 }
 .research-summary { margin: 10px 0 0; color: var(--muted); max-width: 72ch; }
 
-.metrics {
+.entry ul.metrics {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
@@ -170,6 +170,7 @@ h2 { margin-bottom: 24px; font-size: 1.5rem; font-weight: 700; letter-spacing: -
   padding: 0;
   list-style: none;
 }
+.entry ul.metrics li + li { margin-top: 0; }
 .metrics li {
   display: flex;
   flex-direction: column;
@@ -202,7 +203,8 @@ h2 { margin-bottom: 24px; font-size: 1.5rem; font-weight: 700; letter-spacing: -
 
 .research-details { overflow: hidden; transition: max-height 0.35s ease; }
 .js .research-details p { margin: 12px 0 0; color: var(--muted); max-width: 72ch; }
-.research-entry .tags { margin: 16px 0 0; }
+.entry ul.tags { margin: 16px 0 0; padding: 0; }
+.entry ul.tags li + li { margin-top: 0; }
 
 /* Mentors */
 .subheading { margin: 36px 0 16px; font-size: 1.15rem; font-weight: 600; }
@@ -260,8 +262,7 @@ h2 { margin-bottom: 24px; font-size: 1.5rem; font-weight: 700; letter-spacing: -
 @media (max-width: 640px) {
   .site-header { position: static; }
   .nav { flex-direction: column; align-items: flex-start; gap: 6px; height: auto; padding: 12px 0; }
-  .nav-links { gap: 18px; width: 100%; overflow-x: auto; scrollbar-width: none; }
-  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links { flex-wrap: wrap; gap: 8px 18px; width: 100%; }
   .intro { flex-direction: column; gap: 20px; padding: 40px 0 32px; }
   .avatar { width: 96px; height: 96px; }
   h1 { font-size: 2rem; }
