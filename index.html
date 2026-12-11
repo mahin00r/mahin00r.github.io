@@ -38,7 +38,7 @@
       <nav aria-label="Sections">
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
+          <li><a href="#volunteering">Volunteering</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#research">Research</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -73,9 +73,9 @@
       <p>I work with Python, PyTorch, Git and GitHub, and machine learning workflows, and I value clear technical documentation. I'm interested in building reliable software, improving business processes through technology, and contributing to enterprise software development and technology transformation.</p>
     </section>
 
-    <!-- Experience -->
-    <section class="container section" id="experience">
-      <h2>Experience</h2>
+    <!-- Volunteering -->
+    <section class="container section" id="volunteering">
+      <h2>Volunteering</h2>
 
       <article class="entry">
         <div class="entry-head">
@@ -179,21 +179,64 @@
     <section class="container section" id="research">
       <h2>Research</h2>
 
-      <article class="entry">
+      <article class="entry research-entry">
         <div class="entry-head">
-          <h3>Brain MRI Analysis with Vision-Language Models</h3>
+          <h3>Uncertainty-Aware Brain Tumor Segmentation in 3D MRI</h3>
           <p class="entry-date">2026</p>
         </div>
-        <p class="entry-org">Undergraduate thesis &middot; BRAC University</p>
+        <p class="entry-org">Undergraduate thesis &middot; BRAC University &middot; Supervised by Md. Tanzim Reza and Dr. Md. Golam Rabiul Alam</p>
+        <p class="research-summary">A lightweight semi-supervised deep learning framework that segments brain tumors in multimodal 3D MRI with only a fraction of the usual expert annotations, using offline Monte Carlo dropout uncertainty to weight every pseudo-labeled voxel by its reliability.</p>
+        <ul class="metrics" aria-label="Key results">
+          <li><span class="metric-num" data-count="0.887" data-decimals="3">0</span><span class="metric-label">Dice score</span></li>
+          <li><span class="metric-num" data-count="20" data-suffix="%">0</span><span class="metric-label">label budget</span></li>
+          <li><span class="metric-num" data-count="1735" data-group="true">0</span><span class="metric-label">MRI cases</span></li>
+          <li><span class="metric-num" data-count="614" data-suffix="K">0</span><span class="metric-label">parameters</span></li>
+        </ul>
+        <button class="read-more" type="button" aria-expanded="false" aria-controls="research-mri-details">Read more</button>
+        <div class="research-details" id="research-mri-details" hidden>
+          <p>Expert annotation of 3D brain MRI is one of the biggest bottlenecks in medical AI. My thesis builds a lightweight semi-supervised framework that learns from mostly unlabeled scans: a frozen Monte Carlo dropout &ldquo;supervisor&rdquo; network generates pseudo-labels plus voxel-level reliability maps offline, which then guide a compact 3D U-Net (614K parameters) through reliability-weighted training. Trained on 1,735 multimodal MRI cases (BraTS 2021 + MSD) with only a 20% label budget, it achieved 0.887 Dice &mdash; beating supervised and hard pseudo-labeling baselines &mdash; while running a single deterministic pass at deployment, practical for low-resource clinical settings.</p>
+        </div>
+        <ul class="tags"><li>Deep Learning</li><li>Computer Vision</li><li>Semi-Supervised Learning</li><li>Bayesian Uncertainty</li><li>Efficient AI</li><li>Healthcare AI</li></ul>
       </article>
 
-      <article class="entry">
+      <article class="entry research-entry">
         <div class="entry-head">
-          <h3>YouTube Recommendation Algorithms</h3>
+          <h3>Platform-Mediated Religious Authority in Bangladesh&rsquo;s Islamic YouTube Ecology: A 20-Channel Pilot</h3>
           <p class="entry-date">2026</p>
         </div>
-        <p class="entry-org">Faculty-supervised research</p>
+        <p class="entry-org">BRAC University Silver Jubilee Research Conference 2026 &middot; Presenter: Dr. Moiyen Zalal Chowdhury &middot; Co-author: Mahinoor Rahman</p>
+        <p class="research-summary">A computational social science pilot mapping how YouTube&rsquo;s platform infrastructure &mdash; publishing channels, video packaging, and recommendation systems &mdash; reshapes religious authority in Bangladesh.</p>
+        <ul class="metrics" aria-label="Key figures">
+          <li><span class="metric-num" data-count="20">0</span><span class="metric-label">channels</span></li>
+          <li><span class="metric-num" data-count="72" data-suffix="M+">0</span><span class="metric-label">subscriptions</span></li>
+          <li><span class="metric-num" data-count="15.6" data-decimals="1" data-suffix="B">0</span><span class="metric-label">historical views</span></li>
+          <li><span class="metric-num" data-count="100">0</span><span class="metric-label">coded videos</span></li>
+        </ul>
+        <button class="read-more" type="button" aria-expanded="false" aria-controls="research-youtube-details">Read more</button>
+        <div class="research-details" id="research-youtube-details" hidden>
+          <p>A computational social science study of how platform infrastructure reshapes religious authority. We built a census-like pilot of 20 Islamic YouTube channels in Bangladesh (72M+ subscriber memberships, 15.6B historical views), coded 100 videos for authority signals, thumbnails, and packaging, and linked them to audience observations. The work shows how sermons become data &mdash; captured, repackaged, and recirculated by recommendation systems &mdash; and how audiences deliberately try to &ldquo;cultivate&rdquo; their algorithmic feeds. It sits at the intersection of anthropology and computer science: platform data analysis, algorithm auditing, and a foundation for future NLP work on large-scale religious media corpora.</p>
+        </div>
+        <ul class="tags"><li>Data Science</li><li>Recommender Systems</li><li>Algorithm Auditing</li><li>NLP</li><li>Human-Computer Interaction</li><li>AI Ethics</li></ul>
       </article>
+
+      <h3 class="subheading">Mentors &amp; Supervisors</h3>
+      <div class="mentor-grid">
+        <div class="mentor">
+          <p class="mentor-name">Dr. Moiyen Zalal Chowdhury</p>
+          <p class="mentor-title">Assistant Professor of Anthropology, BRAC University</p>
+          <p class="mentor-role">Research teacher &amp; mentor</p>
+        </div>
+        <div class="mentor">
+          <p class="mentor-name">Md. Tanzim Reza</p>
+          <p class="mentor-title">Senior Lecturer, CSE, BRAC University</p>
+          <p class="mentor-role">Thesis supervisor</p>
+        </div>
+        <div class="mentor">
+          <p class="mentor-name">Md. Golam Rabiul Alam</p>
+          <p class="mentor-title">Professor, CSE, BRAC University</p>
+          <p class="mentor-role">Thesis supervisor</p>
+        </div>
+      </div>
     </section>
 
     <!-- Education -->
@@ -238,5 +281,7 @@
   <footer class="site-footer">
     <div class="container">&copy; 2026 Mahinoor Rahman</div>
   </footer>
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>
