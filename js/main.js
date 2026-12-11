@@ -116,4 +116,46 @@
     );
     sectionsById.forEach((section) => navObserver.observe(section));
   }
+
+  /* ---------- Copy-email buttons ---------- */
+  const toast = document.getElementById("toast");
+  let toastTimer;
+
+  function showToast(message, isError = false) {
+    toast.textContent = message;
+    toast.classList.toggle("error", isError);
+    toast.classList.add("visible");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove("visible"), 2500);
+  }
+
+  async function copyText(text) {
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch {
+      // The async Clipboard API is missing or blocked outside secure contexts.
+      const field = document.createElement("textarea");
+      field.value = text;
+      field.setAttribute("readonly", "");
+      field.style.position = "fixed";
+      field.style.opacity = "0";
+      document.body.append(field);
+      field.select();
+      const copied = document.execCommand("copy");
+      field.remove();
+      if (!copied) throw new Error("Copy was blocked");
+    }
+  }
+
+  document.querySelectorAll("[data-copy-email]").forEach((button) => {
+    button.addEventListener("click", async () => {
+      const email = button.dataset.copyEmail;
+      try {
+        await copyText(email);
+        showToast(`Email copied: ${email}`);
+      } catch {
+        showToast(`Couldn't copy automatically. Email: ${email}`, true);
+      }
+    });
+  });
 })();
